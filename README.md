@@ -2,7 +2,6 @@
   GitHub Profile README
   To display this on your GitHub profile, place it in a PUBLIC repository named
   exactly after your GitHub username: felicia-guo/felicia-guo
-  Before committing, find-and-replace "felicia-guo" with your actual GitHub username.
 -->
 
 <div align="center">
@@ -24,9 +23,19 @@ Designing, fabricating, and field-testing drones, planetary rovers, underwater t
 
 <br>
 
-![Carnegie Mellon](https://img.shields.io/badge/Carnegie_Mellon-B.S._Mechanical_Engineering-0E1B2A?style=flat-square)
-![Minor](https://img.shields.io/badge/Minor-Robotics-4A5866?style=flat-square)
-![Status](https://img.shields.io/badge/Seeking-Summer_2027_Internship-C42B22?style=flat-square)
+<p align="center">
+  <a href="https://www.meche.engineering.cmu.edu/">
+    <img src="https://img.shields.io/badge/CARNEGIE_MELLON-B.S._MECHANICAL_ENGINEERING-C41230?style=flat-square&labelColor=1E293B" alt="Carnegie Mellon — B.S. Mechanical Engineering">
+  </a>
+  &nbsp;
+  <a href="https://www.ri.cmu.edu/">
+    <img src="https://img.shields.io/badge/MINOR-ROBOTICS-334155?style=flat-square&labelColor=1E293B" alt="Minor — Robotics">
+  </a>
+  &nbsp;
+  <a href="mailto:feliciaguo@cmu.edu">
+    <img src="https://img.shields.io/badge/SEEKING-SUMMER_2027_INTERNSHIP-C42B22?style=flat-square&labelColor=1E293B" alt="Seeking — Summer 2027 Internship">
+  </a>
+</p>
 
 </div>
 
@@ -59,13 +68,13 @@ Full engineering case studies and photos are available on my [portfolio](https:/
 ### Technical Toolkit
 
 **Mechanical &amp; Fabrication**  
-![SolidWorks](https://img.shields.io/badge/SolidWorks-0E1B2A?style=flat-square)
-![Fusion 360](https://img.shields.io/badge/Fusion_360-0E1B2A?style=flat-square)
-![Onshape](https://img.shields.io/badge/Onshape-0E1B2A?style=flat-square)
-![Inventor](https://img.shields.io/badge/Inventor-0E1B2A?style=flat-square)
-![AutoCAD](https://img.shields.io/badge/AutoCAD-0E1B2A?style=flat-square)
-![FDM & Resin 3D Printing](https://img.shields.io/badge/FDM_%26_Resin_3D_Printing-0E1B2A?style=flat-square)
-![Machining](https://img.shields.io/badge/Machining-0E1B2A?style=flat-square)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-1E293B?style=flat-square)
+![Fusion 360](https://img.shields.io/badge/Fusion_360-1E293B?style=flat-square)
+![Onshape](https://img.shields.io/badge/Onshape-1E293B?style=flat-square)
+![Inventor](https://img.shields.io/badge/Inventor-1E293B?style=flat-square)
+![AutoCAD](https://img.shields.io/badge/AutoCAD-1E293B?style=flat-square)
+![FDM & Resin 3D Printing](https://img.shields.io/badge/FDM_%26_Resin_3D_Printing-1E293B?style=flat-square)
+![Machining](https://img.shields.io/badge/Machining-1E293B?style=flat-square)
 
 **Electrical &amp; Hardware**  
 ![Altium](https://img.shields.io/badge/Altium-4A5866?style=flat-square)
