@@ -27,13 +27,13 @@ Designing, fabricating, and field-testing drones, planetary rovers, underwater t
   <a href="https://www.meche.engineering.cmu.edu/">
     <img src="https://img.shields.io/badge/CARNEGIE_MELLON-B.S._MECHANICAL_ENGINEERING-C41230?style=flat-square&labelColor=1E293B" alt="Carnegie Mellon — B.S. Mechanical Engineering">
   </a>
-  &nbsp;
+  &nbsp;&nbsp;
   <a href="https://www.ri.cmu.edu/">
-    <img src="https://img.shields.io/badge/MINOR-ROBOTICS-334155?style=flat-square&labelColor=1E293B" alt="Minor — Robotics">
+    <img src="https://img.shields.io/badge/MINOR-ROBOTICS-C41230?style=flat-square&labelColor=1E293B" alt="Minor — Robotics">
   </a>
-  &nbsp;
+  &nbsp;&nbsp;
   <a href="mailto:feliciaguo@cmu.edu">
-    <img src="https://img.shields.io/badge/SEEKING-SUMMER_2027_INTERNSHIP-C42B22?style=flat-square&labelColor=1E293B" alt="Seeking — Summer 2027 Internship">
+    <img src="https://img.shields.io/badge/SEEKING-SUMMER_2027_INTERNSHIP-C41230?style=flat-square&labelColor=1E293B" alt="Seeking — Summer 2027 Internship">
   </a>
 </p>
 
@@ -77,19 +77,19 @@ Full engineering case studies and photos are available on my [portfolio](https:/
 ![Machining](https://img.shields.io/badge/Machining-1E293B?style=flat-square)
 
 **Electrical &amp; Hardware**  
-![Altium](https://img.shields.io/badge/Altium-4A5866?style=flat-square)
-![KiCad](https://img.shields.io/badge/KiCad-4A5866?style=flat-square)
-![EasyEDA](https://img.shields.io/badge/EasyEDA-4A5866?style=flat-square)
-![Soldering](https://img.shields.io/badge/Soldering-4A5866?style=flat-square)
-![Perfboard Prototyping](https://img.shields.io/badge/Perfboard_Prototyping-4A5866?style=flat-square)
+![Altium](https://img.shields.io/badge/Altium-475569?style=flat-square)
+![KiCad](https://img.shields.io/badge/KiCad-475569?style=flat-square)
+![EasyEDA](https://img.shields.io/badge/EasyEDA-475569?style=flat-square)
+![Soldering](https://img.shields.io/badge/Soldering-475569?style=flat-square)
+![Perfboard Prototyping](https://img.shields.io/badge/Perfboard_Prototyping-475569?style=flat-square)
 
 **Programming**  
-![Python](https://img.shields.io/badge/Python-C42B22?style=flat-square)
-![C++](https://img.shields.io/badge/C++-C42B22?style=flat-square)
-![C](https://img.shields.io/badge/C-C42B22?style=flat-square)
-![MATLAB](https://img.shields.io/badge/MATLAB-C42B22?style=flat-square)
-![Java](https://img.shields.io/badge/Java-C42B22?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-C42B22?style=flat-square)
+![Python](https://img.shields.io/badge/Python-C41230?style=flat-square)
+![C++](https://img.shields.io/badge/C++-C41230?style=flat-square)
+![C](https://img.shields.io/badge/C-C41230?style=flat-square)
+![MATLAB](https://img.shields.io/badge/MATLAB-C41230?style=flat-square)
+![Java](https://img.shields.io/badge/Java-C41230?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-C41230?style=flat-square)
 
 ---
 
